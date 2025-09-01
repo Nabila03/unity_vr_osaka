@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SkyboxVideo
+  m_EditorClassIdentifier: 
+  m_GroupName: SkyboxVideo
+  m_GUID: 7bd0f240fbcc7be4da8a05f5fd084c93
+  m_SerializeEntries:
+  - m_GUID: 107e30aa87f70664293cad1b917a6a0e
+    m_Address: Menara118
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13b92b3e24b5d5841a22f03cc2a8aad6
+    m_Address: AngkorWat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 362a74e7fc92d2b4590ef22a4eedcc0e
+    m_Address: Golf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cb75bddbb58caa4c942de86a8dfed56
+    m_Address: MountainBike
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f5048afd5da9a04b8929777f053bbc9
+    m_Address: DenaiKeladi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe44bf9e711581f45b5d52d8dca9e05b
+    m_Address: CatEye
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 255c57a6097bf874bb6196801652f46d, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 415af072006dd514ca7ebca0716b39ec, type: 2}
+    - {fileID: 11400000, guid: 4827e72590e851143a2b7c146fabe945, type: 2}
