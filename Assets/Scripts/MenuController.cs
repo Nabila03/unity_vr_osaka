@@ -20,7 +20,7 @@ public class MenuController : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene(1); // Will be back to first forest scene
+            SceneManager.LoadScene(1); // Will be back to first 360 video scene
         }
     }
 }

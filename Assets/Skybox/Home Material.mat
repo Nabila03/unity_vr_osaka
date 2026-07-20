@@ -70,7 +70,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Tex:
-        m_Texture: {fileID: 8900000, guid: 8da2792c1c4e1d345a5dbd7111dd79fe, type: 3}
+        m_Texture: {fileID: 8900000, guid: b9225ba0773cf594b97bd0ba799bb4b7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:

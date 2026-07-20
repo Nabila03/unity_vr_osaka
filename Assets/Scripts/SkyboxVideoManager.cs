@@ -5,10 +5,25 @@ using TMPro;
 
 public class SkyboxVideoManager : MonoBehaviour
 {
-    public VideoPlayer videoPlayer;
-    public GameObject EndPopUp, exitBtn;
-    public TMP_Text timerText;
-    public float timer = 30f;
+    [Header ("Video Player")]
+    [SerializeField]
+    private VideoPlayer videoPlayer;
+
+    [Header("Exit Pop Up")]
+    [SerializeField]
+    private GameObject exitParent;
+    [SerializeField]
+    private GameObject exitPopUp, exitBtn;
+
+    [Header ("Timer")]
+    [SerializeField]
+    private TMP_Text timerText;
+    [SerializeField]
+    private float startTimer = 10f;
+
+    [Header ("Next Scene")]
+    [SerializeField]
+    private string nextSceneName;
 
     private float currentTime;
     private bool isEnd = false;
@@ -21,32 +36,36 @@ public class SkyboxVideoManager : MonoBehaviour
 
     void Start()
     {
-        currentTime = timer;
+        currentTime = startTimer;
         SetPosition();
 
-        if (EndPopUp != null || exitBtn != null)
+        if (exitPopUp != null || exitBtn != null)
         {
-            EndPopUp.SetActive(false);
+            exitPopUp.SetActive(false);
             exitBtn.SetActive(true);
         }
 
         if (videoPlayer != null)
             videoPlayer.loopPointReached += OnVideoFinished;
+
+        
     }
 
     private void SetPosition()
     {
-        Vector3 pos = mainCam.transform.position + mainCam.transform.forward * 5f;
+        Vector3 pos = mainCam.transform.position + mainCam.transform.forward * 1.5f;
+        exitParent.transform.position = pos;
     }
 
     void OnVideoFinished(VideoPlayer vp)
     {
         Debug.Log("Video selesai!");
 
-        if (EndPopUp != null || exitBtn != null)
+        if (exitPopUp != null || exitBtn != null)
         {
-            EndPopUp.SetActive(true);
+            exitPopUp.SetActive(true);
             exitBtn.SetActive(false);
+            SetPosition();
         }
 
         isEnd = true;
@@ -57,7 +76,7 @@ public class SkyboxVideoManager : MonoBehaviour
         if (isEnd)
         {
             currentTime -= Time.deltaTime;
-            timerText.text = $"Going to the next challenge in <b>{currentTime.ToString("0")}</b> seconds.";
+            timerText.text = $"Going to the next challenge ({nextSceneName}) in <b>{currentTime.ToString("0")}</b> seconds.";
 
             if (currentTime < 0)
             {
@@ -78,7 +97,7 @@ public class SkyboxVideoManager : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene(1); // Will be back to first forest scene
+            SceneManager.LoadScene(1); // Will be back to first 360 video scene
         }
     }
 }
